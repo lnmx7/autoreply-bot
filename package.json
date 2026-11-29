@@ -1,0 +1,8 @@
+{
+  "name": "autoreply-bot",
+  "version": "1.0.0",
+  "description": "Discord auto-reply bot: keyword triggers, slash-command management",
+  "main": "index.js",
+  "scripts": { "start": "node index.js" },
+  "dependencies": { "discord.js": "^14.16.3" }
+}
