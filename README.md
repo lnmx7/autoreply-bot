@@ -5,6 +5,7 @@
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/autoreply-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/autoreply_bot.zip)
 
 **Version:** 1.0.0  
+**Language:** JavaScript  
 `Discord` `Bot` `JavaScript` `Node.js` `Auto Reply` `Slash Commands` `discord.js` `Dark Studio`
 
 ## 🚀 Setup
