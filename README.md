@@ -2,7 +2,7 @@
 
 > A Discord bot that replies automatically to the words you choose: add replies with /autoreply add and pick the match mode (word or phrase, whole message, or starts with), and use variables like {user} and {server}. It ignores Arabic diacritics and letter case, has a per-channel cooldown against spam, and replies never ping @everyone.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/autoreply-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/autoreply_bot.zip)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/autoreply-bot) · [⬇️ Download / تحميل](https://lnmxapp.com/files/autoreply_bot.zip)
 
 **Version:** 1.0.0  
 **Language:** JavaScript  
@@ -42,6 +42,6 @@ node index.js
 بوت ديسكورد يرد تلقائياً على الكلمات اللي تحددها: تضيف الرد من أمر /autoreply add مع اختيار طريقة المطابقة (كلمة أو عبارة، الرسالة كلها، أو تبدأ بـ)، وتستخدم متغيرات مثل {user} و{server}. يتجاهل التشكيل وحالة الأحرف، فيه كولداون لكل روم يمنع السبام، والردود ما تمنشن @everyone.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/autoreply-bot/releases)
